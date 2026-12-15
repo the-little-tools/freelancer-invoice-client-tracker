@@ -1,10 +1,12 @@
-![Promo](docs/promo.png)
+![Bilingual freelancer invoice and client tracker Excel template 雙語自由工作者發票與客戶追蹤表範本](docs/promo.png)
 
 # Bilingual Freelancer Invoice & Client Tracker — Excel & Google Sheets Template / 雙語自由工作者發票與客戶追蹤表範本
 
 A bilingual (English / 繁體中文) Excel and Google Sheets template for freelancers to track clients, invoices, payments and outstanding balances in one place.
 
 一款雙語（English / 繁體中文）Excel 與 Google Sheets 範本，協助自由工作者在同一份試算表中追蹤客戶、發票、收款與未結清餘額。
+
+Format: editable .xlsx spreadsheet, no macros — open in Microsoft Excel or Google Sheets. / 格式：可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 或 Google Sheets 開啟。
 
 ## Full Version / 完整版
 
